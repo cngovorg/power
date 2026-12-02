@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>官员如何处理上级的错误？ · 当官 · 千金散</title> <meta name="description" content="指出上级错误，收益归集体，风险却由个人承担。本文从唐代给事中封驳、宋代台谏风闻奏事到明代谏诤与廷杖，分析纠错制度的设计与实际运行，说明为什么“说真话”从来不只是道德勇气的问题。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://power.cngov.org/handling-a-superiors-mistake/"> <link rel="alternate" hreflang="zh-CN" href="https://power.cngov.org/handling-a-superiors-mistake/"><link rel="alternate" hreflang="en-US" href="https://power.cngov.org/en/handling-a-superiors-mistake/"><link rel="alternate" hreflang="x-default" href="https://power.cngov.org/handling-a-superiors-mistake/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 当官"> <meta property="og:title" content="官员如何处理上级的错误？ · 当官 · 千金散"> <meta property="og:description" content="指出上级错误，收益归集体，风险却由个人承担。本文从唐代给事中封驳、宋代台谏风闻奏事到明代谏诤与廷杖，分析纠错制度的设计与实际运行，说明为什么“说真话”从来不只是道德勇气的问题。"> <meta property="og:url" content="https://power.cngov.org/handling-a-superiors-mistake/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="官员如何处理上级的错误？ · 当官 · 千金散"> <meta name="twitter:description" content="指出上级错误，收益归集体，风险却由个人承担。本文从唐代给事中封驳、宋代台谏风闻奏事到明代谏诤与廷杖，分析纠错制度的设计与实际运行，说明为什么“说真话”从来不只是道德勇气的问题。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 当官","url":"https://power.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"官员如何处理上级的错误？","description":"指出上级错误，收益归集体，风险却由个人承担。本文从唐代给事中封驳、宋代台谏风闻奏事到明代谏诤与廷杖，分析纠错制度的设计与实际运行，说明为什么“说真话”从来不只是道德勇气的问题。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/" aria-current="page">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/handling-a-superiors-mistake/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://power.cngov.org/">当官</a> <span>/</span> <span>WC-284</span> <span>/</span> <span>china</span> <span>/</span><span>中国历史</span> </div> <h1 class="article-title">官员如何处理上级的错误？</h1> <p class="article-hook">说出错误的人，为什么常常没有好下场？</p> <div class="article-meta"> <span class="tag">当官</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>5 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>“敢于直言”在传统叙事里几乎总是美德，但若把它放回官场处境中，会发现一个尴尬的事实：纠错的好处由大家分享，代价却由指出错误的人独自承担。一个官员发现上级判断有误，说还是不说？说了，可能得罪上官、影响升迁，甚至在严重时遭到惩罚；不说，则错误继续执行，后果由整个体系承担。这个算计并不光彩，却决定了纠错制度能否真正运转。</p>
+<h2 id="那天">那天</h2>
+<p>各朝都设计过纠错机制。唐代的门下省给事中有封驳权，可以把认为不妥的诏令涂改退回，这使纠错成为一道正式程序，而不是个人英雄行为。宋代的台谏官可以“风闻奏事”，即根据传闻弹劾大臣，降低了举证门槛，鼓励主动揭发问题。包拯等以刚直著称的官员，正是在这种制度环境中获得声名。</p>
+<p>但制度并不能消除风险。明代的谏诤往往伴随着严厉惩罚，廷杖就是最极端的例子：大臣因言获罪，在朝堂上受杖，轻则重伤，重则丧命。海瑞上书批评皇帝，事前备好棺木，这个著名细节说明纠错的成本有时高到需要以生命为代价。制度提供了说话的渠道，却没有保证说话者安全。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>第一种直觉是<strong>有制度就能纠错</strong>。制度只提供渠道，真正决定官员是否开口的，是开口之后的后果。</p>
+<p>第二种直觉是<strong>谏诤者只是道德高尚</strong>。道德当然重要，但可持续的纠错依赖对说话者的保护，而不能只依赖个人牺牲。</p>
+<p>第三种直觉是<strong>沉默的官员都不负责任</strong>。多数沉默是对风险的理性反应；把责任全推给个人，会掩盖制度设计上的缺陷。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>三个节点能说明纠错机制的实际处境。</p>
+<p><strong>其一是唐代给事中的封驳。</strong> 《唐六典》与《旧唐书》记载了给事中审核诏令、可以涂改退回的制度。与魏征相关的事例常被后世称道，但关键不在个人，而在于制度承认了“退回”这一动作的合法性。当纠错被纳入程序，个人承担的风险就大为降低——他不是在对抗上级，而是在履行职务。这是纠错机制中最有效的形态。</p>
+<p><strong>其二是宋代台谏的风闻奏事。</strong> 《宋史·包拯传》等记载显示，台谏官可以依据传闻弹劾大臣，不必等待确凿证据。这降低了揭发的门槛，使问题能更早进入政治议程；代价是谣言与政治攻击也可能借机进入，纠错工具本身可能被用作斗争手段。</p>
+<p><strong>其三是明代谏诤与廷杖。</strong> 《明史·海瑞传》记载海瑞上疏直言、事先备棺的情节。这个场景之所以震撼，是因为它把纠错的成本推到极致：说话等于赌命。当一个制度需要官员以生命为代价才能纠错时，它实际收到的直言一定非常稀少。</p>
+<table>
+<thead>
+<tr>
+<th>机制</th>
+<th>纠错渠道</th>
+<th>风险承担</th>
+<th>实际效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>封驳</td>
+<td>制度化的退回权</td>
+<td>主要由机构承担</td>
+<td>较稳定，依赖程序权威</td>
+</tr>
+<tr>
+<td>风闻奏事</td>
+<td>允许依据传闻弹劾</td>
+<td>弹劾者承担反击风险</td>
+<td>灵敏但易被滥用</td>
+</tr>
+<tr>
+<td>常规谏诤</td>
+<td>上书言事</td>
+<td>言者个人承担</td>
+<td>取决于皇帝宽容度</td>
+</tr>
+<tr>
+<td>廷杖</td>
+<td>既是惩罚也是威慑</td>
+<td>言者承担肉体风险</td>
+<td>压制直言</td>
+</tr>
+<tr>
+<td>沉默</td>
+<td>不表态</td>
+<td>集体承担错误后果</td>
+<td>短期安全、长期积累问题</td>
+</tr>
+</tbody>
+</table>
+<h2 id="原来如此">原来如此</h2>
+<p>纠错机制是否有效，取决于谁承担纠错的成本。当成本由机构承担——比如封驳属于职务行为——纠错就能稳定运行；当成本全压在个人身上——比如需要备棺上疏——纠错就只能依赖罕见的道德英雄。制度设计的真正任务，不是鼓励勇气，而是降低勇气的代价。</p>
+<h2 id="可是">可是</h2>
+<p>一个具体分歧是：风闻奏事究竟扩大了监督，还是制造了政治倾轧？支持者认为它让信息更快上达，抑制了权臣坐大；批评者指出，允许以传闻弹劾，容易被用来构陷政敌。宋代台谏在后期的表现，使这个争论持续了很久。</p>
+<p>史料方面，关于谏诤的记载集中于少数著名案例，它们之所以被记录，正因为其极端。大量日常、温和、有效的纠错行为没有进入史册，这可能让我们高估“悲壮式谏诤”而低估“程序性纠错”的作用。</p>
+<h2 id="后来">后来</h2>
+<p>官员处理上级错误的方式，表面上是个人选择，实际上是成本计算的结果。制度把纠错变成职务行为时，说真话的人就多；制度把纠错变成个人冒险时，说真话的人就少，只剩下少数备好棺材的孤例。理解这一点，比单纯赞美勇气更有价值。</p>
+<h2 id="且听下回">且听下回</h2>
+<ul>
+<li>《封驳权为什么在后世逐渐萎缩？》</li>
+<li>《风闻奏事如何变成了斗争工具？》</li>
+<li>《廷杖对官场风气产生了什么影响？》</li>
+</ul> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《旧唐书·魏征传》</li><li>《唐六典》</li><li>《宋史·包拯传》</li><li>《明史·海瑞传》</li><li>台谏与封驳制度研究著作（版本与页码待编辑核验，不作为独立来源）</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://power.cngov.org/official-reports/"> <span class="related-id">WC-264</span> <span> <span class="related-title" style="display:block">古代官员如何写工作报告？</span> <span class="related-reason" style="display:block">同写「官员」：《官员如何处理上级的错误？》看到的是说出错误的人，为什么常常没有好下场；《古代官员如何写工作报告？》把它推到另一面：报告不仅传递事实，也管理风险。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">当官</span> </a><a class="related-card" href="https://power.cngov.org/county-capacity/"> <span class="related-id">WC-266</span> <span> <span class="related-title" style="display:block">一个县令如何管理几万人？</span> <span class="related-reason" style="display:block">同写「官员」：《官员如何处理上级的错误？》看到的是说出错误的人，为什么常常没有好下场；《一个县令如何管理几万人？》把它推到另一面：他依赖大量不在史书中心的人。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">当官</span> </a><a class="related-card" href="https://throne.cngov.org/emperor-workday/"> <span class="related-id">WC-028</span> <span> <span class="related-title" style="display:block">皇帝一天到底工作多久？先看看他早上能不能睡到自然醒</span> <span class="related-reason" style="display:block">同写「官场」：《官员如何处理上级的错误？》看到的是说出错误的人，为什么常常没有好下场；《皇帝一天到底工作多久？先看看他早上能不能睡到自然醒》把它推到另一面：文件真的都摆到他面前了吗。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">龙椅</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-284%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-284 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-284";
+const storyTitle = "官员如何处理上级的错误？";
+const storyUrl = "https://power.cngov.org/handling-a-superiors-mistake/";
+const storyTheme = "power";
+const storySlug = "handling-a-superiors-mistake";
+const storyLang = "zh";
+const storyThemeLabel = "当官";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>

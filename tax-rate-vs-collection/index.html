@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>税率与实收之间有多少距离？ · 当官 · 千金散</title> <meta name="description" content="账面税率与实际负担是两套数字。本文比较不同朝代的税制设计，看免役、折纳、附加、豁免与折算如何把名义税率改写成完全不同的实收结构，并解释为什么同一项税制在不同地区会产生不同结果。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://power.cngov.org/tax-rate-vs-collection/"> <link rel="alternate" hreflang="zh-CN" href="https://power.cngov.org/tax-rate-vs-collection/"><link rel="alternate" hreflang="en-US" href="https://power.cngov.org/en/tax-rate-vs-collection/"><link rel="alternate" hreflang="x-default" href="https://power.cngov.org/tax-rate-vs-collection/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 当官"> <meta property="og:title" content="税率与实收之间有多少距离？ · 当官 · 千金散"> <meta property="og:description" content="账面税率与实际负担是两套数字。本文比较不同朝代的税制设计，看免役、折纳、附加、豁免与折算如何把名义税率改写成完全不同的实收结构，并解释为什么同一项税制在不同地区会产生不同结果。"> <meta property="og:url" content="https://power.cngov.org/tax-rate-vs-collection/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="税率与实收之间有多少距离？ · 当官 · 千金散"> <meta name="twitter:description" content="账面税率与实际负担是两套数字。本文比较不同朝代的税制设计，看免役、折纳、附加、豁免与折算如何把名义税率改写成完全不同的实收结构，并解释为什么同一项税制在不同地区会产生不同结果。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 当官","url":"https://power.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"税率与实收之间有多少距离？","description":"账面税率与实际负担是两套数字。本文比较不同朝代的税制设计，看免役、折纳、附加、豁免与折算如何把名义税率改写成完全不同的实收结构，并解释为什么同一项税制在不同地区会产生不同结果。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/" aria-current="page">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/tax-rate-vs-collection/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://power.cngov.org/">当官</a> <span>/</span> <span>WC-296</span> <span>/</span> <span>china</span> <span>/</span><span>中国历史</span> </div> <h1 class="article-title">税率与实收之间有多少距离？</h1> <p class="article-hook">名义税率是给人看的，实际负担是给人受的。</p> <div class="article-meta"> <span class="tag">当官</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>5 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>制度书里写明的税率，与实际纳税者感受到的负担，经常不是一回事。一个被称为“轻”的税制，可能伴随着名目繁多的附加；一个被称为“重”的税制，可能因为大量豁免而只落在少数人身上。</p>
+<p>把税率当成负担的直接指标，会误判整个财政史。真正需要比较的是：从名义规定到实际缴纳，中间发生了什么？</p>
+<h2 id="那天">那天</h2>
+<p>名义税率要经过几道改写，才成为实际负担。</p>
+<p><strong>折算。</strong> 应缴实物要折成钱，或应缴钱要折成实物。折率由谁定、何时定、按什么价格定，都会改变实际数额。折率看似技术细节，实际是税负调整的主要空间。</p>
+<p><strong>附加。</strong> 正税之外还有各种名目的加征：运输费、仓储费、手续费、杂耗。这些名目单独看都不大，加起来可能超过正税。</p>
+<p><strong>豁免。</strong> 某些人群、地区或年份被减免。豁免改变了负担的分布，也把剩余负担推向没有豁免资格的人。</p>
+<p><strong>时点。</strong> 征收时间与农时、市场价格、货币供需相互关联。同样数额的税，在不同时间缴纳，实际成本差别很大。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>第一种直觉是<strong>低税率等于轻负担</strong>。如果附加与折算不受约束，低税率完全可以对应重负担。反过来，高税率若伴随大量豁免，实际平均负担可能不高。</p>
+<p>第二种直觉是<strong>统一税制意味着统一负担</strong>。制度文本上统一，执行条件各地不同。交通、市场、货币流通、地方官能力的差异，会让同一条法令产生不同结果。</p>
+<p>第三种直觉是<strong>数字可以直接比较</strong>。度量衡、货币单位、计价方式在变化，不同朝代的“一石”“一贯”不是同一回事。脱离具体语境比较数字，得到的只是错觉。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>从材料看，名义税率的改写主要有四种方式。</p>
+<p><strong>以折率改写。</strong> 折率偏离市场价格时，折纳本身就形成隐性加税或减税。由于折率由官府确定，它成为调节收入而不改动税率的方便工具。</p>
+<p><strong>以名目改写。</strong> 正税之外增设名目，可以在不动税率的前提下增加收入。名目越多，纳税人越难核算总负担，监督也越困难。</p>
+<p><strong>以身份改写。</strong> 免役、优免、特权身份改变了谁实际承担。表面上税率一致，实际上负担向缺乏豁免资格的人群集中。</p>
+<p><strong>以时间改写。</strong> 预征、缓征、分期，都改变了实际成本。预征相当于提前占用纳税人资源，其负担不体现在税率上。</p>
+<p>还有一种容易被低估的改写，是征收单位本身的变化。同一税目在不同时期可能以实物、钱币或折色缴纳，计价基准也在变动。即便条文一字未改，实际负担也会随价格与流通状况漂移。这解释了为什么某些税制在文本上长期稳定，纳税人的感受却不断变化。研究这类问题时，制度文本提供的是框架，价格与流通材料提供的是实际重量，两者缺一不可。</p>
+<table>
+<thead>
+<tr>
+<th>名义制度</th>
+<th>实际执行</th>
+<th>差异来源</th>
+<th>对负担的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实物税</td>
+<td>折钱缴纳</td>
+<td>折率与市价偏离</td>
+<td>隐性增减</td>
+</tr>
+<tr>
+<td>正税定额</td>
+<td>附加名目并存</td>
+<td>地方筹措需求</td>
+<td>总负担上升</td>
+</tr>
+<tr>
+<td>普遍征收</td>
+<td>身份豁免广泛</td>
+<td>特权分布不均</td>
+<td>负担向无豁免者集中</td>
+</tr>
+<tr>
+<td>按年征收</td>
+<td>预征或缓征</td>
+<td>财政时点压力</td>
+<td>时间成本转移</td>
+</tr>
+<tr>
+<td>统一标准</td>
+<td>地区执行有别</td>
+<td>交通与市场差异</td>
+<td>地区负担不等</td>
+</tr>
+</tbody>
+</table>
+<h2 id="原来如此">原来如此</h2>
+<p>税制真正面对的对象，不是税率，而是<strong>可征收能力</strong>。国家能收到什么，取决于它能看见什么、能到达哪里、能说服或强制谁缴纳。</p>
+<p>税率是这套能力的说明书，不是能力的本身。一个税率为“轻”的王朝，可能因为登记完备、征收严密而收到很多；一个税率为“重”的王朝，可能因为控制力不足而收得很少。</p>
+<p>由此可以理解一个重要现象：改革税制时，改动税率往往最容易，也最不影响实际收入。真正改变收入的，通常是登记方式、折率、附加与征收权的调整。</p>
+<h2 id="可是">可是</h2>
+<p>一个争议是如何评价“轻税”政治。如果只看名义税率，很多王朝都留下了轻税承诺；如果看实际负担，结论可能相反。评价的关键在于采用哪一套数字，而两套数字都不是伪造的。</p>
+<p>另一个争议是附加名目的性质。有些附加有明确用途，如运输与仓储成本；有些则是纯粹的利益输送。没有具体材料时，很难把二者分开，笼统批评容易失真。</p>
+<p>还需保留一点：制度书与出土文书呈现的税率常常不同。前者是规范，后者是执行。把两者混用，会得出错误结论。比较时应说明使用的是哪一类材料。</p>
+<h2 id="后来">后来</h2>
+<p>税率与实收之间的距离，不是统计误差，而是制度运行的空间。折算、附加、豁免与时点，都是在这个空间里被填写的。</p>
+<p>给一项税制做体检，不要只看它宣布收多少，而要看它实际让谁在什么时间、以什么形式缴纳。真正决定负担的，是后面这些细节。</p>
+<h2 id="且听下回">且听下回</h2>
+<ul>
+<li>《折率由谁决定？》</li>
+<li>《附加名目为什么难以清理？》</li>
+<li>《免税的人越多，剩下的人负担多重？》</li>
+</ul> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《汉书·食货志》</li><li>《唐六典》</li><li>《旧唐书·食货志》</li><li>《宋史·食货志》</li><li>中国古代税制、折纳与附加研究（版本与页码待编辑核验，不作为独立来源）</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://power.cngov.org/why-taxes-fail/"> <span class="related-id">WC-295</span> <span> <span class="related-title" style="display:block">税收为什么总是收不上来？</span> <span class="related-reason" style="display:block">同写「财政」：《税率与实收之间有多少距离？》看到的是名义税率是给人看的，实际负担是给人受的；《税收为什么总是收不上来？》把它推到另一面：税率写在纸上，税收到得了仓库才算数。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">当官</span> </a><a class="related-card" href="https://power.cngov.org/light-tax-promises/"> <span class="related-id">WC-297</span> <span> <span class="related-title" style="display:block">为什么“轻徭薄赋”常常落空？</span> <span class="related-reason" style="display:block">同写「财政」：《税率与实收之间有多少距离？》看到的是名义税率是给人看的，实际负担是给人受的；《为什么“轻徭薄赋”常常落空？》把它推到另一面：减税的空间，往往早就被支出占满了。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">当官</span> </a><a class="related-card" href="https://empire.cngov.org/war-fiscal-turning-point/"> <span class="related-id">WC-262</span> <span> <span class="related-title" style="display:block">战争为何总是财政转折点？</span> <span class="related-reason" style="display:block">同写「财政」：《税率与实收之间有多少距离？》看到的是名义税率是给人看的，实际负担是给人受的；《战争为何总是财政转折点？》把它推到另一面：战争结束，账本不会跟着复位。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">散场</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-296%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-296 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-296";
+const storyTitle = "税率与实收之间有多少距离？";
+const storyUrl = "https://power.cngov.org/tax-rate-vs-collection/";
+const storyTheme = "power";
+const storySlug = "tax-rate-vs-collection";
+const storyLang = "zh";
+const storyThemeLabel = "当官";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>

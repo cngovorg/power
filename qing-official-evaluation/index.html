@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>清代如何考核官员？ · 当官 · 千金散</title> <meta name="description" content="清代考绩常被简化为定期考核，但真正的难点是如何把复杂的地方治理压缩成可比较的等级。本文拆解京察与大计的运作、考语的形成与制度的激励扭曲，看考核为何总在公正与形式之间摇摆。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://power.cngov.org/qing-official-evaluation/"> <link rel="alternate" hreflang="zh-CN" href="https://power.cngov.org/qing-official-evaluation/"><link rel="alternate" hreflang="en-US" href="https://power.cngov.org/en/qing-official-evaluation/"><link rel="alternate" hreflang="x-default" href="https://power.cngov.org/qing-official-evaluation/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 当官"> <meta property="og:title" content="清代如何考核官员？ · 当官 · 千金散"> <meta property="og:description" content="清代考绩常被简化为定期考核，但真正的难点是如何把复杂的地方治理压缩成可比较的等级。本文拆解京察与大计的运作、考语的形成与制度的激励扭曲，看考核为何总在公正与形式之间摇摆。"> <meta property="og:url" content="https://power.cngov.org/qing-official-evaluation/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="清代如何考核官员？ · 当官 · 千金散"> <meta name="twitter:description" content="清代考绩常被简化为定期考核，但真正的难点是如何把复杂的地方治理压缩成可比较的等级。本文拆解京察与大计的运作、考语的形成与制度的激励扭曲，看考核为何总在公正与形式之间摇摆。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 当官","url":"https://power.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"清代如何考核官员？","description":"清代考绩常被简化为定期考核，但真正的难点是如何把复杂的地方治理压缩成可比较的等级。本文拆解京察与大计的运作、考语的形成与制度的激励扭曲，看考核为何总在公正与形式之间摇摆。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/" aria-current="page">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/qing-official-evaluation/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://power.cngov.org/">当官</a> <span>/</span> <span>WC-275</span> <span>/</span> <span>china</span> <span>/</span><span>清</span> </div> <h1 class="article-title">清代如何考核官员？</h1> <p class="article-hook">要给治理打分，先得决定什么算成绩。</p> <div class="article-meta"> <span class="tag">当官</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>5 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>一提起古代考核，很多人想到的是“三年一考，评定等级”。这套说法不算错，却过于顺滑。它让人以为朝廷有一套清晰的尺子，量一量就能分出高下。</p>
+<p>异常点在于：地方治理涉及治安、赋税、赈灾、教化、工程等大量事务，不同地区的难度天差地别。要把这些压缩成几个等级，必然先做一件事——决定什么算成绩。而一旦标准确定，官员就会朝标准努力，甚至只朝标准努力。考核因此从测量工具，变成了塑造行为的装置。</p>
+<h2 id="那天">那天</h2>
+<p>先还原考核是怎么运作的。清代对京官与外官分别有考察制度，中央与地方官各自按周期接受评定。京察与大计是其中最重要的环节，评定结果关系到升降、留任与处分。</p>
+<p>材料从哪来？主要依靠各级长官的考语、任内奏报与钱粮刑名等事务的完成情形。考语要用简练的文字概括一位官员的操守、政事与才具，这本身就是一种高度压缩的判断。</p>
+<p>难点也随之出现。第一，信息来自上级，而上级未必了解细节；第二，许多事务难以量化，教化、民事纠纷的化解、地方秩序的维持，都不容易写进表格；第三，标准统一而地区差异巨大，同样的工作在不同地方意味着完全不同的难度。</p>
+<p>于是考核变成一种折中：既要看可见的指标，又要靠主观评语；既要讲统一标准，又不得不照顾实际情况。这种折中，让考核始终在公正与形式之间摇摆。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>第一种直觉是<strong>考核越严，吏治越好</strong>。制度严密不等于信息真实。当考核压力升高，官员更可能包装材料、回避风险，把精力投向容易显示成绩的领域。</p>
+<p>第二种直觉是<strong>考语就是客观评价</strong>。考语出自上级之手，受关系、印象与利益影响。同一个人在不同人笔下，可能得到完全不同的评语。</p>
+<p>第三种直觉是<strong>不合格者会被淘汰</strong>。实际运作中，处分往往集中在少数典型案例，多数人落在中间地带。考核更重要功能，是维持秩序与激励，而不是大规模筛选。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>从材料看，清代考核有几层值得拆开的结构。</p>
+<p><strong>指标可见性决定努力方向。</strong> 钱粮完欠、盗案多寡这类可计算的项目，容易被突出；教化、民事调解这类难以量化的工作，容易在考语里被一笔带过。</p>
+<p><strong>考语是压缩判断。</strong> 短短数语要概括一人全年表现，必然依赖印象与典型事例。越简短，越容易受到少数事件的左右。</p>
+<p><strong>上级既是评委也是利益相关者。</strong> 考核由上级主持，而上级与下属之间存在任务委派与责任连带。评价下属，也在评价自己。</p>
+<p><strong>地区差异难以抹平。</strong> 同样一份考成，在富庶地区与贫瘠地区含义不同。统一标准能提高可比性，却也可能制造不公。</p>
+<p><strong>结果与机会挂钩。</strong> 考核影响升迁，升迁影响下一次考核的位置。考核因此不只是终点，也是下一轮竞争的起点。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>表面功能</th>
+<th>实际效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>考语</td>
+<td>客观评价</td>
+<td>上级印象与典型事例的压缩</td>
+</tr>
+<tr>
+<td>钱粮指标</td>
+<td>衡量能力</td>
+<td>引导资源投向可计算事务</td>
+</tr>
+<tr>
+<td>刑名盗案</td>
+<td>衡量治安</td>
+<td>诱发避案与化案的策略</td>
+</tr>
+<tr>
+<td>统一标准</td>
+<td>公平可比</td>
+<td>掩盖地区难度差异</td>
+</tr>
+<tr>
+<td>处分升降</td>
+<td>奖惩分明</td>
+<td>多数人停留在中间地带</td>
+</tr>
+</tbody>
+</table>
+<p>这张表说明，考核不是中性的测量，而是一套会改变被考核者行为的激励结构。</p>
+<h2 id="原来如此">原来如此</h2>
+<p><strong>考核真正生产的，不是评级，而是被考核者对自己的重新规划。</strong></p>
+<p>一旦标准确定，聪明的官员就会调整投入：把精力放在容易被看见、容易被记录的事务上。这不是道德堕落，而是对激励的理性回应。考核制度要问的第一个问题，因此不是“评得准不准”，而是“它让官员把时间花在了哪里”。</p>
+<p>这也解释了为什么考核改革总是困难：改标准，就等于改所有人的行为预期，反对者不在少数。</p>
+<h2 id="可是">可是</h2>
+<p>一个争议是考绩制度的实际有效性。有研究认为它维持了官僚体系的基本秩序，为升迁提供了可辩护的依据；也有研究指出它常常流于形式，考语雷同、区分度有限。两种判断对应不同的材料与时期。</p>
+<p>另一个争议是严刑峻法式的问责是否可取。强调惩戒的人认为它能遏制怠惰；强调制度的人认为它诱发避责与虚报。这个争论至今没有定论，也不该被草率定论。</p>
+<p>还需注意，留存下来的考语与档案，多数涉及被特别记录的人，未必能代表绝大多数官员的日常。</p>
+<h2 id="后来">后来</h2>
+<p>清代考核官员，难题不在要不要考，而在考什么、谁来考、考完之后发生什么。</p>
+<p>它把复杂的治理压缩成等级，又把等级变成升迁的依据。压缩让比较成为可能，也让激励发生扭曲。考核因此既是一份成绩单，也是一份行为指南——官员读到的，永远不只是自己的分数，还有下一步该把力气花在哪里。</p>
+<h2 id="且听下回">且听下回</h2>
+<ul>
+<li>《古代官员如何写工作报告？》</li>
+<li>《皇帝怎么防止大臣骗自己？》</li>
+<li>《古代也有裁员吗？》</li>
+</ul> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《清史稿·选举志》</li><li>《清会典》</li><li>清代京察大计与文官考核研究（版本与页码待编辑核验，不作为独立来源）</li><li>清代官员考语与人事档案研究（版本与页码待编辑核验，不作为独立来源）</li><li>清代吏治与考成制度研究论著（具体版本见资料包）</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://power.cngov.org/county-magistrate/"> <span class="related-id">WC-263</span> <span> <span class="related-title" style="display:block">县令是不是基层背锅侠？</span> <span class="related-reason" style="display:block">同写「官员」：《清代如何考核官员？》看到的是要给治理打分，先得决定什么算成绩；《县令是不是基层背锅侠？》把它推到另一面：他管几万人，却连自己的人手都定不了。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">当官</span> </a><a class="related-card" href="https://power.cngov.org/writing-a-self-assessment/"> <span class="related-id">WC-283</span> <span> <span class="related-title" style="display:block">官员如何写自我评价？</span> <span class="related-reason" style="display:block">同写「官员」：《清代如何考核官员？》看到的是要给治理打分，先得决定什么算成绩；《官员如何写自我评价？》把它推到另一面：自己写自己，到底写给谁看。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">当官</span> </a><a class="related-card" href="https://injustice.cngov.org/qing-farmer-year/"> <span class="related-id">WC-155</span> <span> <span class="related-title" style="display:block">一个清代农户的一年</span> <span class="related-reason" style="display:block">同写「清代」：《清代如何考核官员？》看到的是要给治理打分，先得决定什么算成绩；《一个清代农户的一年》把它推到另一面：种地不是只看天，还要看税单和银价。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">背锅</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-275%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-275 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-275";
+const storyTitle = "清代如何考核官员？";
+const storyUrl = "https://power.cngov.org/qing-official-evaluation/";
+const storyTheme = "power";
+const storySlug = "qing-official-evaluation";
+const storyLang = "zh";
+const storyThemeLabel = "当官";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>

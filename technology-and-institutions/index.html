@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>技术为何改变不了制度？ · 当官 · 千金散</title> <meta name="description" content="技术常被当作改变历史的独立力量，跨朝代比较却发现，技术往往被制度吸收而不触动制度本身。拆开所有权、组织方式、收益分配与制度吸纳四个环节，看一项发明如何进入社会，又为何常常只是强化既有结构，而非改写它。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://power.cngov.org/technology-and-institutions/"> <link rel="alternate" hreflang="zh-CN" href="https://power.cngov.org/technology-and-institutions/"><link rel="alternate" hreflang="en-US" href="https://power.cngov.org/en/technology-and-institutions/"><link rel="alternate" hreflang="x-default" href="https://power.cngov.org/technology-and-institutions/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 当官"> <meta property="og:title" content="技术为何改变不了制度？ · 当官 · 千金散"> <meta property="og:description" content="技术常被当作改变历史的独立力量，跨朝代比较却发现，技术往往被制度吸收而不触动制度本身。拆开所有权、组织方式、收益分配与制度吸纳四个环节，看一项发明如何进入社会，又为何常常只是强化既有结构，而非改写它。"> <meta property="og:url" content="https://power.cngov.org/technology-and-institutions/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="技术为何改变不了制度？ · 当官 · 千金散"> <meta name="twitter:description" content="技术常被当作改变历史的独立力量，跨朝代比较却发现，技术往往被制度吸收而不触动制度本身。拆开所有权、组织方式、收益分配与制度吸纳四个环节，看一项发明如何进入社会，又为何常常只是强化既有结构，而非改写它。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 当官","url":"https://power.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"技术为何改变不了制度？","description":"技术常被当作改变历史的独立力量，跨朝代比较却发现，技术往往被制度吸收而不触动制度本身。拆开所有权、组织方式、收益分配与制度吸纳四个环节，看一项发明如何进入社会，又为何常常只是强化既有结构，而非改写它。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/" aria-current="page">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/technology-and-institutions/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://power.cngov.org/">当官</a> <span>/</span> <span>WC-301</span> <span>/</span> <span>china</span> <span>/</span><span>中国历史</span> </div> <h1 class="article-title">技术为何改变不了制度？</h1> <p class="article-hook">技术给出可能性，制度决定谁来兑现。</p> <div class="article-meta"> <span class="tag">当官</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>5 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>人们习惯把技术当成历史的加速器：有了某项发明，社会就应该随之改变。但跨朝代比较会看到大量反例——技术出现了，应用了，甚至相当普及，制度却基本保持原样。有的技术甚至被制度吸收，成为强化旧秩序的工具。</p>
+<p><strong>技术提供的是可能性，制度决定这种可能性由谁来兑现、用于什么目的。</strong> 把两件事混为一谈，就会高估技术的力量，也会低估制度的韧性。</p>
+<h2 id="那天">那天</h2>
+<p>一项技术进入社会，要经过几道关口。</p>
+<p>第一道是所有权。技术由谁掌握？是官营作坊、世家大族、行会，还是分散的农户？掌握者不同，技术的扩散速度不同。</p>
+<p>第二道是组织方式。技术需要配合人力、资金与流程才能发挥作用。同样一项工具，在手工作坊与在大规模组织中，效果差别很大。</p>
+<p>第三道是收益分配。技术带来的剩余归谁？如果收益主要流向既有的权力持有者，他们就有动力维持现有结构，而不是改变它。</p>
+<p>第四道是制度吸纳。当技术提高了征税能力、军事能力或信息控制能力，制度会主动把它纳入自己，而非被它推翻。</p>
+<p>链条的输入是发明与既有需求，处理者是拥有资源与组织能力的群体，输出是应用方式与收益流，承担后果的是生产者与消费者。技术在这一链条中只是其中一个变量，不是全部。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>第一种直觉是<strong>技术决定论</strong>。技术确实改变可能性边界，但从可能到现实之间隔着组织、资源与权力。跨朝代比较显示，这一段距离常常比想象中长。</p>
+<p>第二种直觉是<strong>制度完全决定技术</strong>。制度能限制技术，却不能完全取消它。技术仍会在缝隙中生长，只是常常改变形态，以适应制度环境。</p>
+<p>第三种直觉是<strong>技术改变不了制度就等于技术没用</strong>。这是把两件事对立起来。技术可能改变生活、改变战争方式、改变知识传播，只是未必改变权力的组织方式。影响的范围不同，结论也不同。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>跨朝代比较，可核对的维度有四个。</p>
+<p><strong>一是技术归属。</strong> 官营与民营的差别，决定了创新的激励与扩散。官营技术服务于特定目标，民营技术受市场驱动，两者的命运不同。</p>
+<p><strong>二是组织配套。</strong> 一项技术要产生规模效果，需要相应的组织: 分工、资金、运输、培训。缺了配套，技术只能在小范围内维持。</p>
+<p><strong>三是收益流向。</strong> 如果技术收益被既有结构吸收，制度反而更稳固。这一点常被忽略：技术强化旧秩序，比颠覆旧秩序更常见。</p>
+<p><strong>四是制度吸纳能力。</strong> 制度越能把技术纳入自己的目标——征税、军事、信息——技术就越不容易成为独立的变革力量。</p>
+<p>《宋史·食货志》与《梦溪笔谈》保留了大量技术信息，《天工开物》则展示了明代技术知识的系统化。这些材料说明技术本身并不稀缺，稀缺的是把技术转化为普遍生产力所需的组织条件。</p>
+<table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>官营主导型</th>
+<th>家族作坊型</th>
+<th>分散民用型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>技术归属</td>
+<td>官府与军队</td>
+<td>世家与地方大族</td>
+<td>农户与匠户</td>
+</tr>
+<tr>
+<td>扩散速度</td>
+<td>受行政范围限制</td>
+<td>受家族控制限制</td>
+<td>较慢但广泛</td>
+</tr>
+<tr>
+<td>主要用途</td>
+<td>军事与礼制</td>
+<td>奢侈与日用</td>
+<td>生产与生活</td>
+</tr>
+<tr>
+<td>对制度的影响</td>
+<td>强化既有能力</td>
+<td>巩固地方势力</td>
+<td>缓慢改变可能</td>
+</tr>
+<tr>
+<td>主要局限</td>
+<td>脱离市场需求</td>
+<td>保密阻碍传播</td>
+<td>缺乏规模投入</td>
+</tr>
+</tbody>
+</table>
+<p>这张表的关键在于：没有一种归属方式天然导致制度变革。影响取决于技术与既有结构的结合方式。</p>
+<h2 id="原来如此">原来如此</h2>
+<p>真正需要翻转的，是技术制度二分的思路。制度并不只是障碍，它同时是技术的使用者与组织者。当技术能提高征税、动员与控制能力，制度会主动吸纳它，把它变成自身的一部分。</p>
+<p>因此，技术改变的不是制度本身，而是<strong>制度运作的可能性边界</strong>。边界是否会被利用，取决于谁掌握组织资源、谁获得收益、谁有权决定是否推广。把问题从技术有没有用，改成技术被谁用来做什么，才真正接近历史现场。</p>
+<h2 id="可是">可是</h2>
+<p>一个争议是：为什么某些社会的技术未能持续转化为制度变革？李约瑟式的提问影响很大，但批评者指出，问题预设了某种单一路径，忽略了不同社会的目标差异。技术没有走向某条路，不等于失败。</p>
+<p>另一个争议是：技术的定义是否过于现代？古代的技术、技艺、方术之间没有清晰界限，用现代分类去整理，可能切掉了原本重要的内容。</p>
+<p>还有一个史料争议：关于技术的记载多集中在器物与成果，对组织方式、成本与推广过程着墨很少。我们看到的往往是技术被记录下来的那一刻，而不是它如何改变生活的过程。</p>
+<h2 id="后来">后来</h2>
+<p>技术为何改变不了制度？因为技术只提供可能性，而可能性要变成现实，必须经过所有权、组织方式、收益分配与制度吸纳这几道关口。制度不是站在技术对面的阻碍者，它常常是技术最积极的采用者——只要技术能增强它自己的能力。跨朝代看，真正值得比较的不是某项发明有多先进，而是它被谁掌握、用来做什么、又强化了谁的位置。把这三个问题问清楚，技术史才不至于变成器物清单。</p>
+<h2 id="且听下回">且听下回</h2>
+<ul>
+<li>《为什么宋代技术领先却显脆弱？》</li>
+<li>《技术如何改变一场战争？》</li>
+<li>《为什么技术常常“发明两次”？》</li>
+</ul> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《汉书·食货志》</li><li>《宋史·食货志》</li><li>《梦溪笔谈》</li><li>《天工开物》</li><li>科技史与制度史比较研究（版本与页码待编辑核验，不作为独立来源）</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://power.cngov.org/law-and-new-economy/"> <span class="related-id">WC-299</span> <span> <span class="related-title" style="display:block">法律如何适应新经济？</span> <span class="related-reason" style="display:block">同写「制度」：《技术为何改变不了制度？》看到的是技术给出可能性，制度决定谁来兑现；《法律如何适应新经济？》把它推到另一面：交易先出现，规矩随后追赶。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">当官</span> </a><a class="related-card" href="https://power.cngov.org/invention-lags-need/"> <span class="related-id">WC-302</span> <span> <span class="related-title" style="display:block">为什么发明常晚于需求？</span> <span class="related-reason" style="display:block">同写「技术」：《技术为何改变不了制度？》看到的是技术给出可能性，制度决定谁来兑现；《为什么发明常晚于需求？》把它推到另一面：需求早就在那里，问题却迟迟没有被定义。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">当官</span> </a><a class="related-card" href="https://empire.cngov.org/adapting-foreign-technology/"> <span class="related-id">WC-239</span> <span> <span class="related-title" style="display:block">为什么外来技术常被改造？</span> <span class="related-reason" style="display:block">同写「技术」：《技术为何改变不了制度？》看到的是技术给出可能性，制度决定谁来兑现；《为什么外来技术常被改造？》把它推到另一面：传播从来不是复印，而是重写。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">散场</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-301%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-301 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-301";
+const storyTitle = "技术为何改变不了制度？";
+const storyUrl = "https://power.cngov.org/technology-and-institutions/";
+const storyTheme = "power";
+const storySlug = "technology-and-institutions";
+const storyLang = "zh";
+const storyThemeLabel = "当官";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>
